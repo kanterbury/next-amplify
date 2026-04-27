@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 type Post = {
   id: number;
   title: string;
